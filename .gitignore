@@ -1,0 +1,11 @@
+.venv/
+work/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.parquet
+*.db
+*.db-*
+*.zip
+*.tar.gz
+*:Zone.Identifier

@@ -1,0 +1,4 @@
+pandas>=2.2,<3
+pyarrow>=17
+pyiceberg[sql-sqlite,pyarrow,pyiceberg-core]==0.12.0
+ipykernel==7.3.0
